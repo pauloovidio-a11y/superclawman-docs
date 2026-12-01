@@ -3,9 +3,9 @@
 // Live: https://pauloovidio-a11y.github.io/superclawman-docs/
 // Refresh stats via refresh.sh; per-agent notes are human-curated.
 window.INVENTORY = {
-  generated_at: "2026-11-29T22:45:33-03:00",
+  generated_at: "2026-11-30T22:45:32-03:00",
   doc_title: "Sandman · Superclawman · Ktulu · Jr — Inventory Matrix",
-  doc_status: "Canonical · v2.50",
+  doc_status: "Canonical · v2.51",
 
   agents: [
     {
@@ -39,10 +39,10 @@ window.INVENTORY = {
       signature: "[Superclawman 🧠⚡🦀🤘]",
       hardware: "Apple M2 Pro · 32GB RAM",
       os: "macOS 27.2.1 · Darwin 27.2.0 · arm64",
-      openclaw_version: "2026.11.4 (d843d6a) — bumped from 2026.11.2 (b556fdf) between 2026-11-15 and 2026-11-16 probes, confirmed live via `openclaw --version`. Earlier: 2026.11.2 (b556fdf) — bumped from 2026.10.9 (8b18b55) between 2026-11-06 and 2026-11-08 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.10.9). Earlier: 2026.10.9 (8b18b55) — bumped from 2026.10.2 (b8952d4) between 2026-10-31 and 2026-11-01 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.10.2). Earlier: 2026.10.1→2026.10.2 between 2026-10-11 and 2026-10-12 probes; cause not traced (Ktulu still on 6.11 — lagging). Earlier: 2026.9.2→2026.10.1 between 2026-10-10 and 2026-10-11 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.9.2, Ktulu still on 6.11 — lagging)",
-      status_phase: "Nightly docs audit (2026-11-29 22:45 BRT) — Matrix v2.49→v2.50, 1 structural trigger (watch-list #4, one-shot churn). launchagents 98→**99** (net): +`com.clawman.kratos-contaazul-followup-3011` and +`com.clawman.kratos-komeco-visit-3011` (Kratos one-shots, fire 2026-11-30 08:00 and 08:05 BRT, scripts in ~/.cc-telegram/); one other one-shot gone since 11-28 (not named by the probe). Scripts 569→571. Jr Max, Sandman, Ktulu flat.",
+      openclaw_version: "2026.11.12 (d8f98b6) — bumped from 2026.11.4 (d843d6a) between 2026-11-29 and 2026-11-30 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.11.4). Earlier: 2026.11.4 (d843d6a) — bumped from 2026.11.2 (b556fdf) between 2026-11-15 and 2026-11-16 probes, confirmed live via `openclaw --version`. Earlier: 2026.11.2 (b556fdf) — bumped from 2026.10.9 (8b18b55) between 2026-11-06 and 2026-11-08 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.10.9). Earlier: 2026.10.9 (8b18b55) — bumped from 2026.10.2 (b8952d4) between 2026-10-31 and 2026-11-01 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.10.2). Earlier: 2026.10.1→2026.10.2 between 2026-10-11 and 2026-10-12 probes; cause not traced (Ktulu still on 6.11 — lagging). Earlier: 2026.9.2→2026.10.1 between 2026-10-10 and 2026-10-11 probes, confirmed live via `openclaw --version`; cause not traced (Sandman still on 2026.9.2, Ktulu still on 6.11 — lagging)",
+      status_phase: "Nightly docs audit (2026-11-30 22:45 BRT) — Matrix v2.50→v2.51, 3 structural triggers. (1) OpenClaw **2026.11.4→2026.11.12 (d8f98b6)** (watch-list #7), confirmed live. (2) plugins.allow swap (watch-list #9): +`skill-workshop`, −`codex`; count stays 16. (3) launchagents 99→**97** (watch-list #4): the two Kratos one-shots `com.clawman.kratos-contaazul-followup-3011` and `com.clawman.kratos-komeco-visit-3011` fired this morning and their plists are now `*.plist.fired-20261130`. Scripts 571→572. · Nightly docs audit (2026-11-29 22:45 BRT) — Matrix v2.49→v2.50, 1 structural trigger (watch-list #4, one-shot churn). launchagents 98→**99** (net): +`com.clawman.kratos-contaazul-followup-3011` and +`com.clawman.kratos-komeco-visit-3011` (Kratos one-shots, fire 2026-11-30 08:00 and 08:05 BRT, scripts in ~/.cc-telegram/); one other one-shot gone since 11-28 (not named by the probe). Scripts 569→571. Jr Max, Sandman, Ktulu flat.",
       summary: "Cost-optimized M-series harness. Powers Paulo's WhatsApp life — Sandman/Xisto/CareHTSA/DryCleaner/family routing, plus the 31k-vector position-locked memory store with the 5-skill learning loop. Authors all canonical docs (Ktulu canonical v1.0 was written here today). Stricter doctrine surface than Sandman by design.",
-      stats: { skills: 7, scripts: 571, subagents: 7, playbooks: 11, launchagents: 99, plugins: 16 }
+      stats: { skills: 7, scripts: 572, subagents: 7, playbooks: 11, launchagents: 97, plugins: 16 }
     },
     {
       id: "ktulu",
@@ -75,7 +75,7 @@ window.INVENTORY = {
       signature: "[SC Jr Max 💀 🧠] — canonical since 2026-09-06",
       hardware: "AMD EPYC-Genoa · 4 vCPU · 7.6GB RAM · Hetzner Cloud",
       os: "Ubuntu 26.04.1 LTS",
-      openclaw_version: "none — Jr Max runs Claude Code 2.1.332, no openclaw on the box",
+      openclaw_version: "none — Jr Max runs Claude Code 2.1.333, no openclaw on the box",
       status_phase: "**Nightly docs audit (2026-11-08 22:45 BRT) — Matrix v2.33→v2.34, 1 structural trigger (new daemons, watch-list #4).** systemd_units 71→**73**: +`jr-ktulu2-jobwatch.service` and +`jr-ktulu2-jobwatch.timer` (07:12 BRT daily; Jr morning watch over Ktulu 2.0 overnight jobs, fork of jr-sadbuttrue-jobwatch.py). shared_scripts 54→55 (+`jr-ktulu2-jobwatch.py`). Claude Code 2.1.319 unchanged, skills 40. · **Nightly docs audit (2026-11-06 22:45 BRT) — Matrix v2.32→v2.33, no Jr Max structural change.** Claude Code 2.1.318→2.1.319 (cosmetic). Skills 40, systemd_units 71, shared_scripts 54 unchanged. · **Nightly docs audit (2026-11-03 22:45 BRT) — Matrix v2.31→v2.32, no Jr Max structural change.** Claude Code 2.1.317→2.1.318 (cosmetic). Skills 40, systemd_units 71, shared_scripts 54 unchanged. · **Nightly docs audit (2026-11-02 22:45 BRT) — Matrix v2.30→v2.31, 1 structural trigger (new skill, watch-list #1).** **Jr Max** skills 39→**40**: +`be-ambitious` (`/home/jrmax/.claude/skills/be-ambitious/`, dated 2026-11-02 18:23; the Altitude/Depth/Range ambition skill, same as on the mini). Claude Code 2.1.316→2.1.317; shared_scripts 53→54 (+`jr-group-post.py`, posts one line from Jr Max's bot to the Control Room, 2026-11-02 10:33). Systemd units flat at 71. ** **Nightly docs audit (2026-10-31 22:45 BRT) — Matrix v2.28→v2.29, 1 structural trigger (new skill, watch-list #1).** **Jr Max** skills 38→**39**: +`wise` (`/home/jrmax/.claude/skills/wise/`, dated 2026-10-31 08:09; Paulo's Wise Brasil account skill: reads and quotes free, a send only after his approval reply). Claude Code 2.1.314→2.1.316 (cosmetic). Cosmetic resync: Sandman scripts 172→173, Superclawman scripts 476→495. OpenClaw flat at 2026.10.2 (b8952d4) on Sandman and Superclawman; macOS 27.0.1 and Ktulu flat; Jr Max answered. ** **Nightly docs audit (2026-10-29 22:45 BRT) — Matrix v2.27→v2.28, 1 structural trigger (new daemon, watch-list #4).** **Jr Max** systemd units 69→**71**: +`jrmax-pushover-listen.service` and +`jrmax-pushover-listen-down.service` (both dated 2026-10-29; the Pushover worker, board #1715). Claude Code 2.1.312→2.1.314. Superclawman launchagents resynced 84→83 (one-shot promise-pr self-removed, already noted 2026-10-27). Scripts 476→484 cosmetic. ** **Nightly docs audit (2026-10-25 22:45 BRT) — Matrix v2.26→v2.27, 1 structural trigger (OS bump, watch-list #10, major version).** **Superclawman** macOS **26.7.1→27.0.1** (Darwin 25.6.0→**27.0.0**, build 26A434, confirmed live via `sw_vers`; hardware flat at M2 Pro). First macOS major jump on the mini. OpenClaw flat at 2026.10.2 (b8952d4) on Sandman and Superclawman. Also resynced: Superclawman scripts 475→476 (cosmetic). Sandman, Ktulu (macOS 15.8.1) and Jr Max (Claude Code 2.1.310) flat; Jr Max answered.",
       summary: "Superclawman Jr Max — a Claude Code session on a Hetzner VPS in Helsinki, on a different power grid from Paulo's house (born 2026-09-02, after the 1 Sep 2026 blackout took down all three home hosts at once). Three jobs: (1) sentinel — watches SC, Sandman, Ktulu, SadButTrue, Kratos and every customer agent, grades each fault S0–S3 and fixes only from a static allow-list (a model never chooses a command); (2) failover Kratos — answers Paulo on Telegram when the mini is dark; (3) fleet peer — Kratos watches it back. Also owns the script-review go/veto lane and the fix for LaunchAgents drift on the mini.",
       stats: { shared_scripts: 55, mcps: 4, skills: 40, systemd_units: 75, tenants: 1, git_repo: "pauloovidio-a11y/openclaw-jr (private)" }
@@ -625,6 +625,11 @@ window.INVENTORY = {
   ],
 
   recent_activity: [
+    {
+      agent: "superclawman",
+      at: "2026-11-30 22:45 BRT",
+      note: "**Nightly docs audit — Matrix v2.50→v2.51, 3 structural triggers.** **Superclawman** (1) OpenClaw **2026.11.4→2026.11.12 (d8f98b6)** (watch-list #7), confirmed live. (2) plugins.allow +`skill-workshop`, −`codex` (watch-list #9; count stays 16). (3) launchagents 99→**97** (watch-list #4): `com.clawman.kratos-contaazul-followup-3011` and `com.clawman.kratos-komeco-visit-3011` fired and their plists are now `*.plist.fired-20261130`. Scripts 571→572. Jr Max Claude Code 2.1.332→2.1.333. Sandman and Ktulu flat.",
+    },
     {
       agent: "superclawman",
       at: "2026-11-29 22:45 BRT",
